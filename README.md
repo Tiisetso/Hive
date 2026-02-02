@@ -17,5 +17,7 @@ This page serves as a summary of all the projects I completed at Hive both solo 
 | [Wordle Assistant](https://github.com/Tiisetso/hive_rush_wordle) | Wrote the frontend in Python with NiceGUI for a Wordle Solver Assistant made with a team of two. | Trying out Python and a frontend library for fun. |
 | [Public Transport Alerts](https://github.com/Tiisetso/hive_esp8266) | Worked in a team of three using an ESP8266 flashed with NodeMCU to query and display with an I2C screen the arrival times of nearby public transport. | Intro to basic electronics and Lua. |
 | [Wireframe Program](https://github.com/Tiisetso/hive_fdf) | In progress. | Intro to creating a program with graphics. |
-| Stack Sorting | Next in queue. |  |
-| Client Server Comms | Next in queue. |  |
+| Radix Stack Sorter | Completed |  |
+| Client Server Comms | Completed |  |
+| Shell Process Control | Completed |  |
+| Concurrency Simulator | Completed |  |
